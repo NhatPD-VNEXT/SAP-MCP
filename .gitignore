@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# chứa mật khẩu hệ SAP — không bao giờ commit
+systems.json
+.mcp.json
